@@ -835,9 +835,9 @@ __metadata:
   linkType: hard
 
 "@tauri-apps/api@npm:^2.0.0, @tauri-apps/api@npm:^2.12.0":
-  version: 2.13.0
-  resolution: "@tauri-apps/api@npm:2.13.0"
-  checksum: 10/de156f4f3041a992b1b49f8f981589a6eef9737c0d334daefe62be149a1222c2e5f2227c2873c34855cb103a3dfac6c491dc36a2290d281274840d74ffc960f8
+  version: 2.12.5
+  resolution: "@tauri-apps/api@npm:2.12.5"
+  checksum: 10/4b8a79c16d6ebaf2e9355f24668dace05858c7e9546583fdaa913bdcf3ee61a1951ae77acdec0f86d18384e3f3022086ce47820d8dc74670f98f6cc1a51fb096
   languageName: node
   linkType: hard
 
